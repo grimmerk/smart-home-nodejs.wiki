@@ -1,8 +1,8 @@
 Welcome to the smart-home-nodejs wiki!
 
 Some voice commands:
-exec: Increase reading lamp brightness
-query: what is the brightness of table lamp
+- exec: Increase reading lamp brightness
+- query: what is the brightness of table lamp
 
 references:
 - https://developers.google.com/actions/smarthome/
@@ -25,7 +25,7 @@ Note:
 2. you need to wait for login field appearing while adding this Node.js service with ngrok 
 3. oauth server's  client ID and client Secret is hard coded 
 4. you may need to unlink on Google assistant if your node.js server restarts 
-5. unlink before restart server (ip changes) 
+5. unlink before restarting server (ip changes) 
 6. use the same project for google actions & api 
 7. refresh the page will make a new session with empty data
 8. `sync` command does not include the detailed state of each device, only query/report-state/exec 
