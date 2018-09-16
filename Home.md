@@ -1,5 +1,9 @@
 Welcome to the smart-home-nodejs wiki!
 
+Some voice commands:
+exec: Increase reading lamp brightness
+query: what is the brightness of table lamp
+
 references:
 - https://developers.google.com/actions/smarthome/
 - http://techdiy.tk/2018/05/08/Google%20Assistant%20Smart%20Home%20%E7%B0%A1%E4%BB%8B/
