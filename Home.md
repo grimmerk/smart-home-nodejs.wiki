@@ -7,7 +7,7 @@ references:
 Flow:
 1. https://console.actions.google.com/
  create a project for actions: e.g. SmartHomeTest. Then choose Home Control 
-2. https://console.cloud.google.com/, enable Graph API, choose the same project, get API key to replace the key in `config-provider.js`
+2. https://console.cloud.google.com/, enable Graph API, choose the same project, get API key to replace the key in `config-provider.js`, this key is for `REQUEST_SYNC`. Without this, users will not see the new & added devices. 
 3. https://console.cloud.google.com/apis/credentials, create a service account for the same project, replace jwt-key.json
 4. npm install (prerequisite)
 5. npm start, get the site url, use the pre-filled account to login
@@ -24,3 +24,4 @@ Note:
 5. unlink before restart server (ip changes) 
 6. use the same project for google actions & api 
 7. refresh the page will make a new session with empty data
+8. `sync` command does not include the detailed state of each device, only query/report-state/exec 
