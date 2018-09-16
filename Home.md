@@ -1,5 +1,9 @@
 Welcome to the smart-home-nodejs wiki!
 
+references:
+- https://developers.google.com/actions/smarthome/
+- http://techdiy.tk/2018/05/08/Google%20Assistant%20Smart%20Home%20%E7%B0%A1%E4%BB%8B/
+
 Flow:
 1. https://console.actions.google.com/
  create a project for actions: e.g. SmartHomeTest. Then choose Home Control 
