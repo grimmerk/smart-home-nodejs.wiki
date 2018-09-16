@@ -1,0 +1,22 @@
+Welcome to the smart-home-nodejs wiki!
+
+Flow:
+1. https://console.actions.google.com/
+ create a project for actions: e.g. SmartHomeTest. Then choose Home Control 
+2. https://console.cloud.google.com/, enable Graph API, choose the same project, get API key to replace the key in `config-provider.js`
+3. https://console.cloud.google.com/apis/credentials, create a service account for the same project, replace jwt-key.json
+4. npm install (prerequisite)
+5. npm start, get the site url, use the pre-filled account to login
+6. add virtual device(s) on this website (this step can be done later)
+7. https://console.actions.google.com/, in your project, fill invocation, account linking by using the site url
+8. enable test (you may need to do this every time while changing the action project information)
+
+Note:
+
+1. frontend uses comet connection 
+2. you need to wait for login field appearing while adding this Node.js service with ngrok 
+3. oauth server's  client ID and client Secret is hard coded 
+4. you may need to unlink on Google assistant if your node.js server restarts 
+5. unlink before restart server (ip changes) 
+6. use the same project for google actions & api 
+7. refresh the page will make a new session with empty data
