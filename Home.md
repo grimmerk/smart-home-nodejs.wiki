@@ -24,8 +24,8 @@ Note:
 1. frontend uses comet connection 
 2. you need to wait for login field appearing while adding this Node.js service with ngrok 
 3. oauth server's  client ID and client Secret is hard coded 
-4. you may need to unlink on Google assistant if your node.js server restarts 
-5. unlink before restarting server (ip changes) 
+4. you may need to unlink on your phone's Google assistant if your node.js server restarts 
+5. unlink before restarting server (ip changes). steps on iPhone: `google assistant -> click hamburger button -> choose "settings" -> click "home control" item -> click add button -> search and click your service -> popup a "unlink account" button, click this button.` 
 6. use the same project for google actions & api 
 7. refresh the page will make a new session with empty data
 8. `sync` command does not include the detailed state of each device, only query/report-state/exec 
