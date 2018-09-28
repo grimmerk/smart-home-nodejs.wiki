@@ -34,3 +34,4 @@ Note:
 4. refreshing the page will make a new session with empty data. You may need to do the above unlink & reset step. 
 5. use the same project for google actions & api 
 6. `sync` command does not include the detailed state of each device, only query/report-state/exec 
+7. the cloud icon of each device in the webpage may automatically become on since there are some internal timers. 
