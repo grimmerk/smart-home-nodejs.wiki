@@ -8,7 +8,7 @@ references:
 - https://developers.google.com/actions/smarthome/
 - http://techdiy.tk/2018/05/08/Google%20Assistant%20Smart%20Home%20%E7%B0%A1%E4%BB%8B/
 
-Flow:
+Summary of Flow (please check [detailed readme](https://github.com/grimmer0125/smart-home-nodejs) in the meanwhile):
 1. https://console.actions.google.com/
  create a project for actions: e.g. SmartHomeTest. Then choose Home Control 
 2. https://console.cloud.google.com/, enable Graph API, choose the same project, get API key to replace the key in `config-provider.js`, this key is for `REQUEST_SYNC`. Without this, users will not see the new & added devices. 
