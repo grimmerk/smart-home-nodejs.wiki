@@ -35,4 +35,5 @@ Note:
 5. use the same project for google actions & api 
 6. `sync` command does not include the detailed state of each device, only query/report-state/exec 
 7. the cloud icon of each device in the webpage may automatically become on since there are some internal timers. 
-8. `smart-home-app.js` is to implement Google defined API. `smart-home-provider-cloud.js` is the backend of the polymer (client-side-rendering) virtual-device front-end. The former one will call some function defined in the latter one. 
+8. `smart-home-app.js` is to implement Google defined API. `smart-home-provider-cloud.js` is the virtual device management backend of the [polymer](https://www.polymer-project.org/) (client-side-rendering) virtual-device front-end. The former one will call some function defined in the latter one, in order to operate those virtual devices. Their API (endpoints) are very similar. 
+
