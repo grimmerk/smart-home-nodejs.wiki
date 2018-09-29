@@ -26,7 +26,7 @@ Summary of Flow (please check [detailed readme](https://github.com/grimmer0125/s
 
 Note:
 
-1. frontend uses comet connection 
+1. frontend uses comet connection. After people send voice commands via their phone's google assistant, they will be sent to google server -> [ngrok tunnel server](https://ngrok.com/) -> your local server -comet> front-end to udpate the virtual device's UI.    
 2. you need to wait for login field appearing while adding this Node.js service with ngrok 
 3. If your node.js server restarts (ngrok ip changes)
     1. You may need to unlink on your phone's Google assistant. Steps on iPhone: `google assistant -> click hamburger button -> choose "settings" -> click "home control" item -> click add button -> search and click your service -> popup a "unlink account" button, click this button.` 
